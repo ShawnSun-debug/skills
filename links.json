@@ -1,0 +1,163 @@
+{
+  "note": "本文件记录原机器上用户技能入口的 junction/symlink。链接目标不重复复制；实体内容已在仓库的 pstack、ego-skills、agents-skills 镜像中。",
+  "createdAt": "2026-12-20T14:30:07.985Z",
+  "links": [
+    {
+      "path": "home/.agents/skills/architect",
+      "originalTarget": "C:\\Users\\charl\\.local\\share\\open-pstack\\pstack\\skills\\architect",
+      "target": "home/.local/share/open-pstack/pstack/skills/architect"
+    },
+    {
+      "path": "home/.agents/skills/arena",
+      "originalTarget": "C:\\Users\\charl\\.local\\share\\open-pstack\\pstack\\skills\\arena",
+      "target": "home/.local/share/open-pstack/pstack/skills/arena"
+    },
+    {
+      "path": "home/.agents/skills/ask-poteto",
+      "originalTarget": "C:\\Users\\charl\\.local\\share\\open-pstack\\pstack\\skills\\ask-poteto",
+      "target": "home/.local/share/open-pstack/pstack/skills/ask-poteto"
+    },
+    {
+      "path": "home/.agents/skills/automate-me",
+      "originalTarget": "C:\\Users\\charl\\.local\\share\\open-pstack\\pstack\\skills\\automate-me",
+      "target": "home/.local/share/open-pstack/pstack/skills/automate-me"
+    },
+    {
+      "path": "home/.agents/skills/babysit",
+      "originalTarget": "C:\\Users\\charl\\.local\\share\\open-pstack\\pstack\\skills\\babysit",
+      "target": "home/.local/share/open-pstack/pstack/skills/babysit"
+    },
+    {
+      "path": "home/.agents/skills/benchmark-checklist",
+      "originalTarget": "C:\\Users\\charl\\.local\\share\\open-pstack\\pstack\\skills\\benchmark-checklist",
+      "target": "home/.local/share/open-pstack/pstack/skills/benchmark-checklist"
+    },
+    {
+      "path": "home/.agents/skills/blast-radius",
+      "originalTarget": "C:\\Users\\charl\\.local\\share\\open-pstack\\pstack\\skills\\blast-radius",
+      "target": "home/.local/share/open-pstack/pstack/skills/blast-radius"
+    },
+    {
+      "path": "home/.agents/skills/bro",
+      "originalTarget": "C:\\Users\\charl\\.local\\share\\open-pstack\\pstack\\skills\\bro",
+      "target": "home/.local/share/open-pstack/pstack/skills/bro"
+    },
+    {
+      "path": "home/.agents/skills/correct",
+      "originalTarget": "C:\\Users\\charl\\.local\\share\\open-pstack\\pstack\\skills\\correct",
+      "target": "home/.local/share/open-pstack/pstack/skills/correct"
+    },
+    {
+      "path": "home/.agents/skills/create-verification-skill",
+      "originalTarget": "C:\\Users\\charl\\.local\\share\\open-pstack\\pstack\\skills\\create-verification-skill",
+      "target": "home/.local/share/open-pstack/pstack/skills/create-verification-skill"
+    },
+    {
+      "path": "home/.agents/skills/deslop",
+      "originalTarget": "C:\\Users\\charl\\.local\\share\\open-pstack\\pstack\\skills\\deslop",
+      "target": "home/.local/share/open-pstack/pstack/skills/deslop"
+    },
+    {
+      "path": "home/.agents/skills/ds-swarm",
+      "originalTarget": "C:\\Users\\charl\\.local\\share\\open-pstack\\pstack\\skills\\ds-swarm",
+      "target": "home/.local/share/open-pstack/pstack/skills/ds-swarm"
+    },
+    {
+      "path": "home/.agents/skills/ego-browser",
+      "originalTarget": "C:\\Users\\charl\\.local\\share\\ego\\ego-skills",
+      "target": "home/.local/share/ego/ego-skills"
+    },
+    {
+      "path": "home/.agents/skills/how",
+      "originalTarget": "C:\\Users\\charl\\.local\\share\\open-pstack\\pstack\\skills\\how",
+      "target": "home/.local/share/open-pstack/pstack/skills/how"
+    },
+    {
+      "path": "home/.agents/skills/interrogate",
+      "originalTarget": "C:\\Users\\charl\\.local\\share\\open-pstack\\pstack\\skills\\interrogate",
+      "target": "home/.local/share/open-pstack/pstack/skills/interrogate"
+    },
+    {
+      "path": "home/.agents/skills/ketchup",
+      "originalTarget": "C:\\Users\\charl\\.local\\share\\open-pstack\\pstack\\skills\\ketchup",
+      "target": "home/.local/share/open-pstack/pstack/skills/ketchup"
+    },
+    {
+      "path": "home/.agents/skills/maintain-verification-skill",
+      "originalTarget": "C:\\Users\\charl\\.local\\share\\open-pstack\\pstack\\skills\\maintain-verification-skill",
+      "target": "home/.local/share/open-pstack/pstack/skills/maintain-verification-skill"
+    },
+    {
+      "path": "home/.agents/skills/no-comments",
+      "originalTarget": "C:\\Users\\charl\\.local\\share\\open-pstack\\pstack\\skills\\no-comments",
+      "target": "home/.local/share/open-pstack/pstack/skills/no-comments"
+    },
+    {
+      "path": "home/.agents/skills/no-prose",
+      "originalTarget": "C:\\Users\\charl\\.local\\share\\open-pstack\\pstack\\skills\\no-prose",
+      "target": "home/.local/share/open-pstack/pstack/skills/no-prose"
+    },
+    {
+      "path": "home/.agents/skills/poteto-mode",
+      "originalTarget": "C:\\Users\\charl\\.local\\share\\open-pstack\\pstack\\skills\\poteto-mode",
+      "target": "home/.local/share/open-pstack/pstack/skills/poteto-mode"
+    },
+    {
+      "path": "home/.agents/skills/recall",
+      "originalTarget": "C:\\Users\\charl\\.local\\share\\open-pstack\\pstack\\skills\\recall",
+      "target": "home/.local/share/open-pstack/pstack/skills/recall"
+    },
+    {
+      "path": "home/.agents/skills/reflect",
+      "originalTarget": "C:\\Users\\charl\\.local\\share\\open-pstack\\pstack\\skills\\reflect",
+      "target": "home/.local/share/open-pstack/pstack/skills/reflect"
+    },
+    {
+      "path": "home/.agents/skills/reframe",
+      "originalTarget": "C:\\Users\\charl\\.local\\share\\open-pstack\\pstack\\skills\\reframe",
+      "target": "home/.local/share/open-pstack/pstack/skills/reframe"
+    },
+    {
+      "path": "home/.agents/skills/setup-pstack",
+      "originalTarget": "C:\\Users\\charl\\.local\\share\\open-pstack\\pstack\\skills\\setup-pstack",
+      "target": "home/.local/share/open-pstack/pstack/skills/setup-pstack"
+    },
+    {
+      "path": "home/.agents/skills/sharpen",
+      "originalTarget": "C:\\Users\\charl\\.local\\share\\open-pstack\\pstack\\skills\\sharpen",
+      "target": "home/.local/share/open-pstack/pstack/skills/sharpen"
+    },
+    {
+      "path": "home/.agents/skills/technical-writing",
+      "originalTarget": "C:\\Users\\charl\\.local\\share\\open-pstack\\pstack\\skills\\technical-writing",
+      "target": "home/.local/share/open-pstack/pstack/skills/technical-writing"
+    },
+    {
+      "path": "home/.agents/skills/what-did-i-get-done",
+      "originalTarget": "C:\\Users\\charl\\.local\\share\\open-pstack\\pstack\\skills\\what-did-i-get-done",
+      "target": "home/.local/share/open-pstack/pstack/skills/what-did-i-get-done"
+    },
+    {
+      "path": "home/.agents/skills/why",
+      "originalTarget": "C:\\Users\\charl\\.local\\share\\open-pstack\\pstack\\skills\\why",
+      "target": "home/.local/share/open-pstack/pstack/skills/why"
+    },
+    {
+      "path": "home/.claude/skills/astryx",
+      "originalTarget": "C:\\Users\\charl\\.agents\\skills\\astryx",
+      "target": "home/.agents/skills/astryx"
+    },
+    {
+      "path": "home/.config/opencode/skills/ego-browser",
+      "originalTarget": "C:\\Users\\charl\\.local\\share\\ego\\ego-skills",
+      "target": "home/.local/share/ego/ego-skills"
+    }
+  ],
+  "mirroredSymlink": {
+    "path": "~/.local/share/ego/ego-skills",
+    "linkTarget": "C:\\Users\\charl\\.local\\share\\ego\\active_version_dir\\ego-skills\\ego-browser",
+    "intermediateLink": "~/.local/share/ego/active_version_dir -> C:\\Program Files\\Citro Labs\\ego lite\\Application\\Current",
+    "resolvedTarget": "C:\\Program Files\\Citro Labs\\ego lite\\Application\\0.6.5.39\\ego-skills\\ego-browser",
+    "mirroredAs": "home/.local/share/ego/ego-skills"
+  }
+}

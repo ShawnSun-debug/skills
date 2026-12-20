@@ -1,0 +1,22 @@
+{
+  "repo_commit": "e4d8dd2",
+  "synced_at": "2026-12-06T01:54:26+08:00",
+  "engine_version": "0.2.0",
+  "files": [
+    "SKILL.md",
+    "LICENSE",
+    "README.md",
+    "MANIFESTO.md",
+    "references/advanced.md",
+    "references/execution_and_hotswap.md",
+    "references/export_and_archify.md",
+    "references/grilling.md",
+    "references/grounding_guide.md",
+    "references/onboarding_tutorial.md",
+    "references/stage_patterns.md",
+    "references/topology_patterns.md",
+    "docs/examples/expense-tracker-dashboard.html",
+    "docs/images/dashboard-dark.png",
+    "docs/images/dashboard-light.png"
+  ]
+}
